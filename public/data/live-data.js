@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
-  "generatedAt": "2026-12-02T17:00:52.874Z",
+  "generatedAt": "2026-12-02T23:00:42.856Z",
   "source": {
     "summary": "Target, Worst, Medium and Best only from Summary",
     "retention": "All operational details from Retention",
@@ -2959,8 +2959,8 @@ window.DASHBOARD_DATA = {
       "originalValue": 34667,
       "updatedValueRaw": "34667",
       "updatedValue": 34667,
-      "renewalStatusRaw": "Pending - low",
-      "renewalStatus": "Pending Low",
+      "renewalStatusRaw": "Lost",
+      "renewalStatus": "Lost",
       "renewalSchedule": [
         {
           "month": "Nov",
@@ -7382,7 +7382,7 @@ window.DASHBOARD_DATA = {
       "csm": "Sara",
       "product": "Talentera",
       "location": "KSA - Riyadh",
-      "renewalStatus": "Pending Low",
+      "renewalStatus": "Lost",
       "updatedValue": 34667,
       "renewalSchedule": [
         {
@@ -8644,8 +8644,8 @@ window.DASHBOARD_DATA = {
       "renewed": 1455670,
       "pendingHigh": 5333,
       "pendingMedium": 143001,
-      "pendingLow": 54667,
-      "lost": 185386
+      "pendingLow": 20000,
+      "lost": 220053
     },
     "Unassigned": {
       "name": "Unassigned",
@@ -8706,8 +8706,8 @@ window.DASHBOARD_DATA = {
       "renewed": 929350,
       "pendingHigh": 0,
       "pendingMedium": 57334,
-      "pendingLow": 34667,
-      "lost": 108051
+      "pendingLow": 0,
+      "lost": 142718
     },
     "Unassigned": {
       "name": "Unassigned",
@@ -8791,4 +8791,4 @@ window.DASHBOARD_DATA = {
     ]
   }
 };
-window.DASHBOARD_DATA_LOADED_AT = "2026-12-02T17:00:52.877Z";
+window.DASHBOARD_DATA_LOADED_AT = "2026-12-02T23:00:42.860Z";
