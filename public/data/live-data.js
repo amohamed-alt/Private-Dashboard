@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
-  "generatedAt": "2026-12-06T11:00:53.169Z",
+  "generatedAt": "2026-12-06T17:02:17.157Z",
   "source": {
     "summary": "Target, Worst, Medium and Best only from Summary",
     "retention": "All operational details from Retention",
@@ -8791,4 +8791,4 @@ window.DASHBOARD_DATA = {
     ]
   }
 };
-window.DASHBOARD_DATA_LOADED_AT = "2026-12-06T11:00:53.173Z";
+window.DASHBOARD_DATA_LOADED_AT = "2026-12-06T17:02:17.160Z";
