@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
-  "generatedAt": "2026-12-07T05:00:52.524Z",
+  "generatedAt": "2026-12-07T11:00:55.215Z",
   "source": {
     "summary": "Target, Worst, Medium and Best only from Summary",
     "retention": "All operational details from Retention",
@@ -9,9 +9,9 @@ window.DASHBOARD_DATA = {
     "team": {
       "rm": "Team",
       "target": 5392548,
-      "worst": 4803382,
-      "medium": 4953383,
-      "best": 5535795
+      "worst": 4797882,
+      "medium": 4943883,
+      "best": 5530295
     },
     "rms": {
       "Jihad": {
@@ -31,9 +31,9 @@ window.DASHBOARD_DATA = {
       "Faizan": {
         "rm": "Faizan",
         "target": 1635048,
-        "worst": 1323667,
-        "medium": 1327667,
-        "best": 1501078
+        "worst": 1318167,
+        "medium": 1318167,
+        "best": 1495578
       }
     }
   },
@@ -542,8 +542,8 @@ window.DASHBOARD_DATA = {
       "originalValue": 5500,
       "updatedValueRaw": "5500",
       "updatedValue": 5500,
-      "renewalStatusRaw": "Pending - High",
-      "renewalStatus": "Pending High",
+      "renewalStatusRaw": "Renewed",
+      "renewalStatus": "Renewed",
       "renewalSchedule": [
         {
           "month": "Dec",
@@ -5396,8 +5396,8 @@ window.DASHBOARD_DATA = {
       "originalValue": 4000,
       "updatedValueRaw": "4000",
       "updatedValue": 4000,
-      "renewalStatusRaw": "Pending - Medium",
-      "renewalStatus": "Pending Medium",
+      "renewalStatusRaw": "Lost",
+      "renewalStatus": "Lost",
       "renewalSchedule": [
         {
           "month": "Dec",
@@ -6063,7 +6063,7 @@ window.DASHBOARD_DATA = {
       "csm": "Darshna",
       "product": "Talentera",
       "location": "Dubai",
-      "renewalStatus": "Pending High",
+      "renewalStatus": "Renewed",
       "updatedValue": 5500,
       "renewalSchedule": [
         {
@@ -8474,7 +8474,7 @@ window.DASHBOARD_DATA = {
       "csm": "Hatem",
       "product": "Evalufy - Standalone",
       "location": "Qatar",
-      "renewalStatus": "Pending Medium",
+      "renewalStatus": "Lost",
       "updatedValue": 4000,
       "renewalSchedule": [
         {
@@ -8621,11 +8621,11 @@ window.DASHBOARD_DATA = {
       "name": "Faizan",
       "accountsCount": 60,
       "updatedValue": 1358967,
-      "renewed": 1140331,
-      "pendingHigh": 41225,
-      "pendingMedium": 4000,
+      "renewed": 1145831,
+      "pendingHigh": 35725,
+      "pendingMedium": 0,
       "pendingLow": 31603,
-      "lost": 141808
+      "lost": 145808
     },
     "Jihad": {
       "name": "Jihad",
@@ -8663,8 +8663,8 @@ window.DASHBOARD_DATA = {
       "name": "Darshna",
       "accountsCount": 35,
       "updatedValue": 1042211,
-      "renewed": 963585,
-      "pendingHigh": 26225,
+      "renewed": 969085,
+      "pendingHigh": 20725,
       "pendingMedium": 0,
       "pendingLow": 0,
       "lost": 52401
@@ -8675,9 +8675,9 @@ window.DASHBOARD_DATA = {
       "updatedValue": 550663,
       "renewed": 313242,
       "pendingHigh": 59710,
-      "pendingMedium": 7000,
+      "pendingMedium": 3000,
       "pendingLow": 31603,
-      "lost": 139108
+      "lost": 143108
     },
     "Haia": {
       "name": "Haia",
@@ -8791,4 +8791,4 @@ window.DASHBOARD_DATA = {
     ]
   }
 };
-window.DASHBOARD_DATA_LOADED_AT = "2026-12-07T05:00:52.527Z";
+window.DASHBOARD_DATA_LOADED_AT = "2026-12-07T11:00:55.218Z";
