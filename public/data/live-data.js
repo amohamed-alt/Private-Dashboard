@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
-  "generatedAt": "2026-12-13T05:00:53.580Z",
+  "generatedAt": "2026-12-13T11:00:55.801Z",
   "source": {
     "summary": "Target, Worst, Medium and Best only from Summary",
     "retention": "All operational details from Retention",
@@ -9,16 +9,16 @@ window.DASHBOARD_DATA = {
     "team": {
       "rm": "Team",
       "target": 5392548,
-      "worst": 4797882,
-      "medium": 4943883,
+      "worst": 4787382,
+      "medium": 4930383,
       "best": 5530295
     },
     "rms": {
       "Jihad": {
         "rm": "Jihad",
         "target": 1808852,
-        "worst": 1395707,
-        "medium": 1398707,
+        "worst": 1385207,
+        "medium": 1385207,
         "best": 1567655
       },
       "Fadi": {
@@ -4305,8 +4305,8 @@ window.DASHBOARD_DATA = {
       "originalValue": 4000,
       "updatedValueRaw": "4000",
       "updatedValue": 4000,
-      "renewalStatusRaw": "Pending - High",
-      "renewalStatus": "Pending High",
+      "renewalStatusRaw": "Lost",
+      "renewalStatus": "Lost",
       "renewalSchedule": [
         {
           "month": "Sep",
@@ -4367,8 +4367,8 @@ window.DASHBOARD_DATA = {
       "originalValue": 3000,
       "updatedValueRaw": "3000",
       "updatedValue": 3000,
-      "renewalStatusRaw": "Pending - Medium",
-      "renewalStatus": "Pending Medium",
+      "renewalStatusRaw": "Lost",
+      "renewalStatus": "Lost",
       "renewalSchedule": [
         {
           "month": "Aug",
@@ -4398,8 +4398,8 @@ window.DASHBOARD_DATA = {
       "originalValue": 5000,
       "updatedValueRaw": "5000",
       "updatedValue": 5000,
-      "renewalStatusRaw": "Pending - High",
-      "renewalStatus": "Pending High",
+      "renewalStatusRaw": "Lost",
+      "renewalStatus": "Lost",
       "renewalSchedule": [
         {
           "month": "May",
@@ -4436,8 +4436,8 @@ window.DASHBOARD_DATA = {
       "originalValue": 1500,
       "updatedValueRaw": "1500",
       "updatedValue": 1500,
-      "renewalStatusRaw": "Pending - High",
-      "renewalStatus": "Pending High",
+      "renewalStatusRaw": "Lost",
+      "renewalStatus": "Lost",
       "renewalSchedule": [
         {
           "month": "Sep",
@@ -8006,7 +8006,7 @@ window.DASHBOARD_DATA = {
       "csm": "Hatem",
       "product": "Evalufy - Standalone",
       "location": "Jordan - Local",
-      "renewalStatus": "Pending High",
+      "renewalStatus": "Lost",
       "updatedValue": 1500,
       "renewalSchedule": [
         {
@@ -8632,10 +8632,10 @@ window.DASHBOARD_DATA = {
       "accountsCount": 74,
       "updatedValue": 1251546,
       "renewed": 988188,
-      "pendingHigh": 91410,
-      "pendingMedium": 3000,
+      "pendingHigh": 80910,
+      "pendingMedium": 0,
       "pendingLow": 0,
-      "lost": 168948
+      "lost": 182448
     },
     "Fadi": {
       "name": "Fadi",
@@ -8674,10 +8674,10 @@ window.DASHBOARD_DATA = {
       "accountsCount": 58,
       "updatedValue": 550663,
       "renewed": 313242,
-      "pendingHigh": 59710,
-      "pendingMedium": 3000,
+      "pendingHigh": 49210,
+      "pendingMedium": 0,
       "pendingLow": 31603,
-      "lost": 143108
+      "lost": 156608
     },
     "Haia": {
       "name": "Haia",
@@ -8791,4 +8791,4 @@ window.DASHBOARD_DATA = {
     ]
   }
 };
-window.DASHBOARD_DATA_LOADED_AT = "2026-12-13T05:00:53.583Z";
+window.DASHBOARD_DATA_LOADED_AT = "2026-12-13T11:00:55.804Z";
