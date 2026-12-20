@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
-  "generatedAt": "2026-12-20T05:00:47.862Z",
+  "generatedAt": "2026-12-20T11:00:43.590Z",
   "source": {
     "summary": "Target, Worst, Medium and Best only from Summary",
     "retention": "All operational details from Retention",
@@ -9,9 +9,9 @@ window.DASHBOARD_DATA = {
     "team": {
       "rm": "Team",
       "target": 5392548,
-      "worst": 5047895,
-      "medium": 5190896,
-      "best": 5790808
+      "worst": 5027170,
+      "medium": 5170171,
+      "best": 5743580
     },
     "rms": {
       "Jihad": {
@@ -31,9 +31,9 @@ window.DASHBOARD_DATA = {
       "Faizan": {
         "rm": "Faizan",
         "target": 1635048,
-        "worst": 1571747,
-        "medium": 1571747,
-        "best": 1749158
+        "worst": 1551022,
+        "medium": 1551022,
+        "best": 1701930
       }
     }
   },
@@ -4790,8 +4790,8 @@ window.DASHBOARD_DATA = {
       "originalValue": 20725,
       "updatedValueRaw": "20725",
       "updatedValue": 20725,
-      "renewalStatusRaw": "Pending - High",
-      "renewalStatus": "Pending High",
+      "renewalStatusRaw": "Renewed",
+      "renewalStatus": "Renewed",
       "renewalSchedule": [
         {
           "month": "Dec",
@@ -5642,10 +5642,10 @@ window.DASHBOARD_DATA = {
       "clientName": "Amwaj Group",
       "originalValueRaw": "26503",
       "originalValue": 26503,
-      "updatedValueRaw": "26503",
-      "updatedValue": 26503,
-      "renewalStatusRaw": "Pending - low",
-      "renewalStatus": "Pending Low",
+      "updatedValueRaw": "30478.05",
+      "updatedValue": 30478,
+      "renewalStatusRaw": "Renewed",
+      "renewalStatus": "Renewed",
       "renewalSchedule": [
         {
           "month": "Aug",
@@ -5673,8 +5673,8 @@ window.DASHBOARD_DATA = {
       "clientName": "",
       "originalValueRaw": "4712549",
       "originalValue": 4712549,
-      "updatedValueRaw": "4454569.86",
-      "updatedValue": 4454570,
+      "updatedValueRaw": "4458544.91",
+      "updatedValue": 4458545,
       "renewalStatusRaw": "",
       "renewalStatus": "",
       "renewalSchedule": [],
@@ -8188,7 +8188,7 @@ window.DASHBOARD_DATA = {
       "csm": "Darshna",
       "product": "Talentera",
       "location": "Dubai",
-      "renewalStatus": "Pending High",
+      "renewalStatus": "Renewed",
       "updatedValue": 20725,
       "renewalSchedule": [
         {
@@ -8604,8 +8604,8 @@ window.DASHBOARD_DATA = {
       "csm": "Hatem",
       "product": "Talentera",
       "location": "Qatar",
-      "renewalStatus": "Pending Low",
-      "updatedValue": 26503,
+      "renewalStatus": "Renewed",
+      "updatedValue": 30478,
       "renewalSchedule": [
         {
           "month": "Aug",
@@ -8620,11 +8620,11 @@ window.DASHBOARD_DATA = {
     "Faizan": {
       "name": "Faizan",
       "accountsCount": 60,
-      "updatedValue": 1358967,
-      "renewed": 1145831,
-      "pendingHigh": 35725,
+      "updatedValue": 1362942,
+      "renewed": 1197034,
+      "pendingHigh": 15000,
       "pendingMedium": 0,
-      "pendingLow": 31603,
+      "pendingLow": 5100,
       "lost": 145808
     },
     "Jihad": {
@@ -8650,7 +8650,7 @@ window.DASHBOARD_DATA = {
     "Unassigned": {
       "name": "Unassigned",
       "accountsCount": 1,
-      "updatedValue": 4454570,
+      "updatedValue": 4458545,
       "renewed": 0,
       "pendingHigh": 0,
       "pendingMedium": 0,
@@ -8663,8 +8663,8 @@ window.DASHBOARD_DATA = {
       "name": "Darshna",
       "accountsCount": 35,
       "updatedValue": 1042211,
-      "renewed": 969085,
-      "pendingHigh": 20725,
+      "renewed": 989810,
+      "pendingHigh": 0,
       "pendingMedium": 0,
       "pendingLow": 0,
       "lost": 52401
@@ -8672,11 +8672,11 @@ window.DASHBOARD_DATA = {
     "Hatem": {
       "name": "Hatem",
       "accountsCount": 58,
-      "updatedValue": 550663,
-      "renewed": 313242,
+      "updatedValue": 554638,
+      "renewed": 343720,
       "pendingHigh": 49210,
       "pendingMedium": 0,
-      "pendingLow": 31603,
+      "pendingLow": 5100,
       "lost": 156608
     },
     "Haia": {
@@ -8712,7 +8712,7 @@ window.DASHBOARD_DATA = {
     "Unassigned": {
       "name": "Unassigned",
       "accountsCount": 1,
-      "updatedValue": 4454570,
+      "updatedValue": 4458545,
       "renewed": 0,
       "pendingHigh": 0,
       "pendingMedium": 0,
@@ -8791,4 +8791,4 @@ window.DASHBOARD_DATA = {
     ]
   }
 };
-window.DASHBOARD_DATA_LOADED_AT = "2026-12-20T05:00:47.864Z";
+window.DASHBOARD_DATA_LOADED_AT = "2026-12-20T11:00:43.593Z";
