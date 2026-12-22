@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
-  "generatedAt": "2026-12-22T17:00:45.199Z",
+  "generatedAt": "2026-12-22T23:00:44.336Z",
   "source": {
     "summary": "Target, Worst, Medium and Best only from Summary",
     "retention": "All operational details from Retention",
@@ -4757,8 +4757,8 @@ window.DASHBOARD_DATA = {
       "clientName": "Abu Dhabi Family Care Authority",
       "originalValueRaw": "45251",
       "originalValue": 45251,
-      "updatedValueRaw": "45251",
-      "updatedValue": 45251,
+      "updatedValueRaw": "45001",
+      "updatedValue": 45001,
       "renewalStatusRaw": "Renewed",
       "renewalStatus": "Renewed",
       "renewalSchedule": [
@@ -5673,8 +5673,8 @@ window.DASHBOARD_DATA = {
       "clientName": "",
       "originalValueRaw": "4712549",
       "originalValue": 4712549,
-      "updatedValueRaw": "4458544.91",
-      "updatedValue": 4458545,
+      "updatedValueRaw": "4458294.91",
+      "updatedValue": 4458295,
       "renewalStatusRaw": "",
       "renewalStatus": "",
       "renewalSchedule": [],
@@ -8163,7 +8163,7 @@ window.DASHBOARD_DATA = {
       "product": "Talentera",
       "location": "Abu Dhabi",
       "renewalStatus": "Renewed",
-      "updatedValue": 45251,
+      "updatedValue": 45001,
       "renewalSchedule": [
         {
           "month": "Nov",
@@ -8620,8 +8620,8 @@ window.DASHBOARD_DATA = {
     "Faizan": {
       "name": "Faizan",
       "accountsCount": 60,
-      "updatedValue": 1362942,
-      "renewed": 1197034,
+      "updatedValue": 1362692,
+      "renewed": 1196784,
       "pendingHigh": 15000,
       "pendingMedium": 0,
       "pendingLow": 5100,
@@ -8650,7 +8650,7 @@ window.DASHBOARD_DATA = {
     "Unassigned": {
       "name": "Unassigned",
       "accountsCount": 1,
-      "updatedValue": 4458545,
+      "updatedValue": 4458295,
       "renewed": 0,
       "pendingHigh": 0,
       "pendingMedium": 0,
@@ -8662,8 +8662,8 @@ window.DASHBOARD_DATA = {
     "Darshna": {
       "name": "Darshna",
       "accountsCount": 35,
-      "updatedValue": 1042211,
-      "renewed": 989810,
+      "updatedValue": 1041961,
+      "renewed": 989560,
       "pendingHigh": 0,
       "pendingMedium": 0,
       "pendingLow": 0,
@@ -8712,7 +8712,7 @@ window.DASHBOARD_DATA = {
     "Unassigned": {
       "name": "Unassigned",
       "accountsCount": 1,
-      "updatedValue": 4458545,
+      "updatedValue": 4458295,
       "renewed": 0,
       "pendingHigh": 0,
       "pendingMedium": 0,
@@ -8791,4 +8791,4 @@ window.DASHBOARD_DATA = {
     ]
   }
 };
-window.DASHBOARD_DATA_LOADED_AT = "2026-12-22T17:00:45.201Z";
+window.DASHBOARD_DATA_LOADED_AT = "2026-12-22T23:00:44.338Z";
