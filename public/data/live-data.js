@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
-  "generatedAt": "2026-12-22T11:00:45.206Z",
+  "generatedAt": "2026-12-22T17:00:45.199Z",
   "source": {
     "summary": "Target, Worst, Medium and Best only from Summary",
     "retention": "All operational details from Retention",
@@ -3176,8 +3176,8 @@ window.DASHBOARD_DATA = {
       "originalValue": 0,
       "updatedValueRaw": "0",
       "updatedValue": 0,
-      "renewalStatusRaw": "Renewed",
-      "renewalStatus": "Renewed",
+      "renewalStatusRaw": "Pending - Low",
+      "renewalStatus": "Pending Low",
       "renewalSchedule": [],
       "renewalMonths": [],
       "monthlyTotal": 0,
@@ -8791,4 +8791,4 @@ window.DASHBOARD_DATA = {
     ]
   }
 };
-window.DASHBOARD_DATA_LOADED_AT = "2026-12-22T11:00:45.209Z";
+window.DASHBOARD_DATA_LOADED_AT = "2026-12-22T17:00:45.201Z";
