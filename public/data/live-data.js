@@ -1,5 +1,5 @@
 window.DASHBOARD_DATA = {
-  "generatedAt": "2026-12-22T23:00:44.336Z",
+  "generatedAt": "2026-12-23T05:00:44.952Z",
   "source": {
     "summary": "Target, Worst, Medium and Best only from Summary",
     "retention": "All operational details from Retention",
@@ -9,9 +9,9 @@ window.DASHBOARD_DATA = {
     "team": {
       "rm": "Team",
       "target": 5392548,
-      "worst": 5027170,
-      "medium": 5170171,
-      "best": 5743580
+      "worst": 4918627,
+      "medium": 5061628,
+      "best": 5635036
     },
     "rms": {
       "Jihad": {
@@ -31,9 +31,9 @@ window.DASHBOARD_DATA = {
       "Faizan": {
         "rm": "Faizan",
         "target": 1635048,
-        "worst": 1551022,
-        "medium": 1551022,
-        "best": 1701930
+        "worst": 1442479,
+        "medium": 1442479,
+        "best": 1593386
       }
     }
   },
@@ -8791,4 +8791,4 @@ window.DASHBOARD_DATA = {
     ]
   }
 };
-window.DASHBOARD_DATA_LOADED_AT = "2026-12-22T23:00:44.338Z";
+window.DASHBOARD_DATA_LOADED_AT = "2026-12-23T05:00:44.954Z";
